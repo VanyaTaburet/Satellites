@@ -1,0 +1,76 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "Qt-Debug",
+      "inherits": "Qt-Default",
+      "binaryDir": "${sourceDir}/out/build/debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_FLAGS": "-DQT_QML_DEBUG"
+      },
+      "environment": {
+        "QML_DEBUG_ARGS": "-qmljsdebugger=file:{9a3e77ed-c8dd-4f53-91fa-fdee5007fb1d},block"
+      }
+    },
+    {
+      "name": "Qt-Release",
+      "inherits": "Qt-Default",
+      "binaryDir": "${sourceDir}/out/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "hidden": true,
+      "name": "Qt-Default",
+      "inherits": "qt6.9.1",
+      "vendor": {
+        "qt-project.org/Default": {
+          "checksum": "lH3sUe9Vp5ARle3mpXQzGg1pv/Y="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "qt5.15.2",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "C:/QtTrue/5.15.2/msvc2019_64"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x64"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "gpVC9y5Lr4tT5zfcU4B5GlF131E="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "qt6.9.1",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "C:/QtTrue/6.9.1/msvc2022_64"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x64"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "o9vmvenqEnoZqJN7UoubAC2SXOI="
+        }
+      }
+    }
+  ],
+  "vendor": {
+    "qt-project.org/Presets": {
+      "checksum": "rDh5g4QralQvGlSrznKcltDHOXQ="
+    }
+  }
+}
